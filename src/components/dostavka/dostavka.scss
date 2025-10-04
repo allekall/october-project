@@ -1,0 +1,474 @@
+
+
+// .cards {
+//   width: 100%;
+//   font-family: 'Arial', sans-serif;
+//   color: #333;
+
+//   h1 {
+//     font-size: 26px;
+//     font-weight: 600;
+//     margin-bottom: 15px;
+//   }
+
+//   p {
+//     font-size: 14px;
+//     line-height: 1.5;
+//     margin-bottom: 20px;
+//     color: #555;
+//   }
+
+//   // --- блок стоимости доставки ---
+//   .cards-prices {
+//     display: flex;
+//     gap: 20px;
+//     margin: 30px 0;
+
+//     .price-option {
+//       border: 1px solid #ddd;
+//       padding: 20px 25px;
+//       border-radius: 6px;
+//       cursor: pointer;
+//       transition: 0.3s;
+
+//       h3 {
+//         font-size: 16px;
+//         font-weight: 500;
+//         margin-bottom: 8px;
+//       }
+
+//       span {
+//         font-size: 18px;
+//         font-weight: 600;
+//         color: #000;
+//       }
+
+//       &:hover {
+//         border-color: #ff6a00;
+//       }
+
+//       &.active {
+//         border-color: #ff6a00;
+//         background: #fff5ef;
+//       }
+//     }
+//   }
+
+//   // --- карта ---
+//   .map-block {
+//     margin: 40px 0;
+//     text-align: center;
+
+//     img, iframe {
+//       width: 900px;
+//       max-width: 900px;
+//       height: auto;
+//       border: 1px solid #ccc;
+//       border-radius: 10px;
+//     }
+//   }
+
+//   // --- форма обратной связи ---
+//   .question-form {
+//     margin: 50px 0;
+
+//     h2 {
+//       font-size: 22px;
+//       margin-bottom: 20px;
+//     }
+
+//     form {
+//       display: flex;
+//       flex-direction: column;
+//       gap: 15px;
+//       max-width: 600px;
+//       background-color: gray;
+
+//       input, textarea {
+//         padding: 12px;
+//         border: 1px solid #cccccccb;
+//         border-radius: 6px;
+//         font-size: 14px;
+//         outline: none;
+//         transition: border 0.3s;
+
+//         &:focus {
+//           border-color: #ff6a00;
+//         }
+//       }
+
+//       textarea {
+//         min-height: 120px;
+//         resize: vertical;
+//       }
+
+//       button {
+//         width: fit-content;
+//         padding: 12px 25px;
+//         background: #ff6a00;
+//         color: #fff;
+//         font-size: 15px;
+//         border: none;
+//         border-radius: 6px;
+//         cursor: pointer;
+//         transition: 0.3s;
+
+//         &:hover {
+//           background: #e55a00;
+//         }
+//       }
+//     }
+//   }
+
+//   // футер под блоком
+//   .footer-links {
+//     display: flex;
+//     justify-content: center;
+//     flex-wrap: wrap;
+//     gap: 25px;
+//     padding: 25px 0;
+//     font-size: 13px;
+//     color: #888;
+
+//     a {
+//       text-decoration: none;
+//       color: #888;
+//       transition: color 0.3s;
+
+//       &:hover {
+//         color: #ff6a00;
+//       }
+//     }
+//   }
+// }
+
+// .lera{
+//   display: flex;
+// }
+
+
+
+.dostavka {
+  width: 100%;
+  padding: 40px 10%;
+  box-sizing: border-box;
+
+  .dostavka-header {
+    text-align: center;
+    margin-bottom: 40px;
+
+    .lera {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 10px;
+
+      h4 {
+        font-size: 14px;
+        font-weight: 400;
+      }
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 16px;
+      color: #666;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.5;
+    }
+  }
+
+  .dostavka-subtitle {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 30px 0 20px;
+  }
+
+  /* карточки условий */
+  .cards {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+
+    .card {
+      flex: 1;
+      min-width: 200px;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+      &.gray {
+        background: #f5f5f5;
+      }
+
+      &.orange {
+        background: #fff7f0;
+      }
+
+      .subtitle {
+        font-size: 16px;
+        margin-bottom: 8px;
+      }
+
+      .value {
+        font-size: 22px;
+        font-weight: 500;
+
+        &.bold {
+          font-weight: 700;
+        }
+      }
+    }
+  }
+
+  /* блок карты */
+  .map-block {
+    margin: 40px 0;
+
+    h1 {
+      font-size: 22px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+  }
+
+  /* форма вопросов */
+  .asu {
+    margin-bottom: 60px;
+
+    h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 20px;
+      color: #666;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+
+      label {
+        font-size: 14px;
+        font-weight: 500;
+
+        span {
+          color: red;
+        }
+      }
+
+      input,
+      textarea {
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 14px;
+        outline: none;
+
+        &:focus {
+          border-color: orange;
+        }
+      }
+
+      button {
+        padding: 14px;
+        background: orange;
+        color: #fff;
+        border: none;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+
+        &:hover {
+          background: darkorange;
+        }
+      }
+    }
+  }
+
+  /* блок с телефоном и QR */
+  .lll {
+    background: #f16108;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 50px;
+
+    .lll-1 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+
+      p {
+        font-size: 20px;
+        font-weight: 600;
+      }
+
+      .lll-2 {
+        margin-top: 15px;
+
+        .lll-3 {
+          margin-bottom: 15px;
+
+          p {
+            font-size: 14px;
+            color: #555;
+          }
+        }
+
+        .lll-4 {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+
+          .qr img {
+            width: 120px;
+            height: 120px;
+          }
+
+          .buttons-app {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .btn-4 {
+              padding: 10px 15px;
+              border-radius: 10px;
+              background: black;
+              color: #fff;
+              font-size: 14px;
+              cursor: pointer;
+              border: none;
+              text-align: left;
+            }
+          }
+        }
+      }
+
+      .phone {
+        width: 250px;
+        border-radius: 20px;
+      }
+    }
+  }
+
+  /* преимущества */
+  .data {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+
+    .data-card,
+    .carls-card {
+      flex: 1;
+      min-width: 200px;
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 20px;
+      border-radius: 12px;
+      background: #fafafa;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+
+      .data-img,
+      .carl-img {
+        font-size: 28px;
+        color: orange;
+      }
+
+      .text {
+        h3 {
+          font-size: 18px;
+          margin-bottom: 5px;
+        }
+
+        p {
+          font-size: 14px;
+          color: #666;
+        }
+      }
+    }
+  }
+
+  /* адаптивка */
+  @media (max-width: 1024px) {
+    padding: 30px 5%;
+
+    .cards {
+      flex-direction: column;
+    }
+
+    .lll-1 {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .phone {
+        margin-top: 20px;
+        width: 200px;
+      }
+    }
+
+    .data {
+      flex-direction: column;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .dostavka-header {
+      h1 {
+        font-size: 28px;
+      }
+
+      p {
+        font-size: 14px;
+      }
+    }
+
+    .cards .card {
+      padding: 15px;
+      font-size: 14px;
+    }
+
+    .asu form {
+      width: 100%;
+    }
+
+    .lll .lll-1 {
+      .lll-4 {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .phone {
+        width: 160px;
+      }
+    }
+
+    .data .data-card,
+    .data .carls-card {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+}

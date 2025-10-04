@@ -1,0 +1,176 @@
+.footer {
+    background-color: #111;
+    color: #0f0e0e;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 3px;
+
+    .footer-1 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        list-style: none;
+
+        /* Левая часть: логотип и контакты */
+        .footer-left {
+            display: flex;
+            gap: 6px;
+            color: #110c0c;
+            gap: 30px;
+
+            .moscow {
+                font-size: 22px;
+                font-weight: 700;
+                color: #ff4d00;
+                line-height: 1.2;
+
+            }
+
+            div {
+                li:nth-child(1) {
+                    font-size: 18px;
+                    font-weight: 700;
+                    color: #fff;
+                }
+
+                li:nth-child(2) {
+                    font-size: 14px;
+                    color: rgba(155, 158, 163, 1)
+                }
+            }
+        }
+
+        /* Соцсети */
+        .socials {
+            display: flex;
+            gap: 10px;
+            color: #fff;
+            width: 40px;
+            height: 50px;
+
+            .lll {
+                font-size: 25px;
+
+            }
+
+            button {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                background: transparent;
+                border: 1px solid #666;
+                border-radius: 8px;
+                padding: 8px 14px;
+                font-size: 14px;
+                color: #fff;
+                cursor: pointer;
+                transition: 0.2s;
+
+                &:hover {
+                    border-color: #110c0c;
+                }
+            }
+        }
+
+        /* Кнопки App Store и Google Play */
+        .apps {
+            display: flex;
+            gap: 10px;
+
+
+
+            .lll {
+                font-size: 15px;
+            }
+
+            button {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                background: transparent;
+                border: 1px solid #666;
+                border-radius: 8px;
+                padding: 8px 14px;
+                font-size: 14px;
+                color: #fff;
+                cursor: pointer;
+                transition: 0.2s;
+
+
+                &:hover {
+                    border-color: #110c0c;
+                }
+            }
+        }
+
+        /* QR */
+        .qr {
+            img {
+                width: 60px;
+                height: 60px;
+            }
+        }
+    }
+
+    /* Нижняя строка */
+    .footer-bottom {
+        border-top: 1px solid #222;
+        padding-top: 12px;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+
+        li {
+            font-size: 14px;
+            color: gray;
+            list-style-type: none;
+            cursor: pointer;
+            transition: 0.2s;
+
+            &:hover {
+                color: gray;
+        
+            }
+        }
+
+        div {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+;
+
+            li {
+                font-size: 14px;
+                color: gray;
+                list-style-type: none;
+                cursor: pointer;
+                transition: 0.2s;
+
+                &:hover {
+                    color: gray;
+                }
+            }
+        }
+    }
+
+    /* Адаптив */
+    //   @media (max-width: 900px) {
+    //     .footer-1 {
+    //       flex-direction: column;
+    //       align-items: flex-start;
+    //     }
+
+    //     .apps {
+    //       justify-content: flex-start;
+    //     }
+
+    //     .footer-bottom {
+    //       justify-content: flex-start;
+    //     }
+    //   }
+
+}

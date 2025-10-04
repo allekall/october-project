@@ -1,0 +1,172 @@
+
+/* Header.scss */
+
+.header {
+  width: 100%;
+  background-color: #080707;
+  font-family: 'Arial', sans-serif;
+
+  .head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+
+    .moscow {
+      margin-left: 10px;
+      li {
+        list-style: none;
+        font-weight: bold;
+      }
+    }
+
+    .delivering {
+      margin-left: 20px;
+      color: grey;
+      p {
+        margin: 0;
+      }
+    }
+
+    .searcher {
+      flex: 1;
+      margin: 0 20px;
+      input {
+        width: 100%;
+        padding: 8px 12px;
+        border: 1px solid #0705055a;
+        border-radius: 5px;
+        font-size: 14px;
+      }
+    }
+
+    .nav {
+      ul {
+        display: flex;
+        gap: 15px;
+        padding: 0;
+        margin: 0;
+        li {
+          list-style: none;
+          cursor: pointer;
+        }
+        a {
+          text-decoration: none;
+          color:grey;
+          &:hover {
+            color: orange;
+          }
+        }
+      }
+    }
+
+    // .profile {
+    //   /* если иконок нет, оставим пустым */
+    // }
+
+    .logotype {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      .numbers {
+        background-color: orange;
+        border-radius: 50%;
+        padding: 2px 6px;
+        color: white;
+        font-size: 10px;
+      }
+    }
+  }
+
+  .head-mid {
+    width: 100%;
+    overflow-x: auto;
+    padding: 10px 20px;
+    background-color: #f9f9f9;
+
+    .start {
+      display: flex;
+      gap: 15px;
+      li {
+        list-style: none;
+        cursor: pointer;
+      }
+      a {
+        text-decoration: none;
+        color: black;
+        &:hover {
+          color: orange;
+        }
+      }
+    }
+  }
+}
+
+/* Адаптивка */
+@media screen and (max-width: 1024px) {
+  .header .head {
+    flex-direction: column;
+    align-items: flex-start;
+
+    .searcher {
+      margin: 10px 0;
+    }
+
+    .nav ul {
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  }
+
+  .head-mid .start {
+    gap: 10px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .header .head {
+    .moscow li {
+      font-size: 14px;
+    }
+
+    .delivering {
+      p {
+        font-size: 12px;
+      }
+    }
+
+    .searcher input {
+      font-size: 12px;
+    }
+
+    .logotype {
+      gap: 5px;
+      .numbers {
+        font-size: 10px;
+        padding: 2px 4px;
+      }
+    }
+  }
+
+  .head-mid .start li {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .head-mid {
+    padding: 10px;
+    .start {
+      gap: 8px;
+    }
+  }
+
+  .header .head {
+    padding: 10px;
+    .searcher input {
+      padding: 6px 8px;
+    }
+  }
+}
